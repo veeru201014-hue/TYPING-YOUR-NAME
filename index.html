@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cute Message</title>
+
+    <style>
+        body {
+            background: black;
+            color: purple;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        #letter {
+            display: none;
+            margin-top: 50px;
+            padding: 20px;
+            border: 2px solid purple;
+            border-radius: 10px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: #111;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background: purple;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Enter Your Name 💜</h2>
+
+<input type="text" id="name" placeholder="Type your name">
+<button onclick="showLetter()">Submit</button>
+
+<div id="letter"></div>
+
+<script>
+function showLetter() {
+    let name = document.getElementById("name").value;
+
+    let message = `
+    <h2>💌 A Cute Message For You</h2>
+    <p>Hey ${name} 😊,</p>
+    <p>Thanks for submitting your name!</p>
+    <p>Sach bolu toh tumne yaha tak aake already kuch acha kar liya 😄</p>
+    <p>Life mein hamesha aise hi try karte rehna, aur smile karte rehna 💜</p>
+    <p>Tu awesome hai, bas ye kabhi mat bhoolna ✨</p>
+    <p>— From your mini website 😎</p>
+    `;
+
+    document.getElementById("letter").style.display = "block";
+    document.getElementById("letter").innerHTML = message;
+}
+</script>
+
+</body>
+</html>
